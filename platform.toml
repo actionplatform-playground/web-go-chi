@@ -1,0 +1,18 @@
+[project]
+name = "web-go-chi"
+type = "web"
+stack = "go"
+template = "chi"
+ci = "github"
+language = "go"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/web-go-chi"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
